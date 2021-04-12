@@ -1,1 +1,1 @@
-Please visit mucti.com for more information.
+Please visit [mucti.com](mucti.com) for more information.
